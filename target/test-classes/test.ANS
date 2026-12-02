@@ -1,0 +1,12 @@
+a BLEND b STACK 3 BLEND 1 SUBTRACT 6 $
+a BLEND b STACK |- 3 BLEND 1 -| SUBTRACT 6 $
+|- 3 BLEND 4 -| STACK |- 2 SUBTRACT 1 -| $
+10 BLEND valor STACK 4 $
+x : 5 $	
+result : 5 BLEND 3 STACK 4 BLEND 2 SPLIT 3 $
+x : 10 BLEND y $
+10 > 4 $
+Y : 5 BLEND 2 > 3 STACK 4 $
+z : |- 20 SUBTRACT valor -| SPLIT 5 BLEND 3 $
+x : 5 BLEND 3 STACK 2 $
+siOque |- x > 0 -| [ y : y BLEND 1 $ ]
