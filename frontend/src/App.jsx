@@ -8,7 +8,9 @@ import {
 } from './data/tutorialData.js';
 import { exportExecutionToPdf } from './utils/pdfExporter.js';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8081';
+const API_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? 'http://localhost:8081' : 'https://anestesia7-api.onrender.com');
 
 function getDriveEmbedUrl(url) {
   if (!url) return '';
