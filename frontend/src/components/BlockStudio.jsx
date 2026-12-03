@@ -757,19 +757,7 @@ export default function BlockStudio({ apiUrl, onOpenInPlayground, highlightLine 
           >
             Enviar al Playground
           </button>
-          <button
-            className="btn btn-gold btn-sm"
-            onClick={() =>
-              exportExecutionToPdf({
-                code: generatedCode,
-                result,
-                sourceLabel: 'Estudio de Bloques .ANS'
-              })
-            }
-            disabled={!generatedCode.trim()}
-          >
-            Descargar PDF
-          </button>
+          
         </div>
 
         <div className="toolbar-group">

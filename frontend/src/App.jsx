@@ -652,19 +652,6 @@ export default function App() {
                 >
                   Ejemplo Inicial
                 </button>
-                <button
-                  className="btn btn-cyan btn-sm"
-                  onClick={() =>
-                    exportExecutionToPdf({
-                      code,
-                      result,
-                      sourceLabel: 'Playground .ANS'
-                    })
-                  }
-                  disabled={!code.trim()}
-                >
-                  Descargar PDF
-                </button>
               </div>
 
               <div className="toolbar-group">
